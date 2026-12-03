@@ -28,5 +28,15 @@
 		<li><a href="lab2/gettable.php">gettable.php</a></li>
 		<li><a href="lab2/getmenu.php">getmenu.php</a></li>
 	</ul>
+
+	<h1>Лабораторная работа №3</h1>
+	<ul>
+		<li><a href="lab3/strings.php">strings.php</a></li>
+		<li><a href="lab3/date.php">date.php</a></li>
+		<li><a href="lab3/constants.php">constants.php</a></li>
+		<li><a href="lab3/functions.php">functions.php</a></li>
+		<li><a href="lab3/index.php">index.php (Макет сайта)</a></li>
+	</ul>
+	
 </body>
 </html>
