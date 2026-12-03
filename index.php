@@ -49,6 +49,12 @@
 		<li><a href="lab5/file.php">file.php (Работа с файлами)</a></li>
 		<li><a href="lab5/upload.php">upload.php (Загрузка файла на сервер)</a></li>
 	</ul>
+
+	<h1>Лабораторная работа №6</h1>
+	<ul>
+		<li><a href="lab6/cookie.php">cookie.php (Использование cookie)</a></li>
+		<li><a href="lab6/page1.php">page1.php (Использование сессий)</a></li>
+	</ul>
 	
 </body>
 </html>
