@@ -37,6 +37,12 @@
 		<li><a href="lab3/functions.php">functions.php</a></li>
 		<li><a href="lab3/index.php">index.php (Макет сайта)</a></li>
 	</ul>
+
+	<h1>Лабораторная работа №4</h1>
+	<ul>
+		<li><a href="lab4/index.php">index.php (Сайт с GET/POST)</a></li>
+		<li><a href="lab4/calculator.php">calculator.php (Онлайн-калькулятор)</a></li>
+	</ul>
 	
 </body>
 </html>
