@@ -55,6 +55,11 @@
 		<li><a href="lab6/cookie.php">cookie.php (Использование cookie)</a></li>
 		<li><a href="lab6/page1.php">page1.php (Использование сессий)</a></li>
 	</ul>
+
+	<h1>Лабораторная работа №7</h1>
+	<ul>
+		<li><a href="lab7/users.php">users.php (ООП: User и SuperUser)</a></li>
+	</ul>
 	
 </body>
 </html>
