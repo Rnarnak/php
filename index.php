@@ -60,6 +60,11 @@
 	<ul>
 		<li><a href="lab7/users.php">users.php (ООП: User и SuperUser)</a></li>
 	</ul>
+
+<h1>Лабораторная работа №8</h1>
+	<ul>
+		<li><a href="lab8/gbook.php">gbook.php (Гостевая книга на MySQL)</a></li>
+	</ul>
 	
 </body>
 </html>
