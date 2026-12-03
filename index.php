@@ -43,6 +43,12 @@
 		<li><a href="lab4/index.php">index.php (Сайт с GET/POST)</a></li>
 		<li><a href="lab4/calculator.php">calculator.php (Онлайн-калькулятор)</a></li>
 	</ul>
+
+	<h1>Лабораторная работа №5</h1>
+	<ul>
+		<li><a href="lab5/file.php">file.php (Работа с файлами)</a></li>
+		<li><a href="lab5/upload.php">upload.php (Загрузка файла на сервер)</a></li>
+	</ul>
 	
 </body>
 </html>
