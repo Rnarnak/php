@@ -1,5 +1,5 @@
 <?php
-$day = date('N');
+$day = date('N'); # не строгое сравнение php сам приводит строку к числу и сразу открывает нужный case
 ?>
 <!DOCTYPE html>
 <html lang="ru">
