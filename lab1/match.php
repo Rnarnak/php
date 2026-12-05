@@ -1,5 +1,5 @@
 <?php
-$day = (int)date('N');
+$day = (int)date('N'); # строгое сравнение сранивает строку (от date('N') если без инт они не совпадут и удут default
 ?>
 <!DOCTYPE html>
 <html lang="ru">
