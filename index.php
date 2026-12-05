@@ -44,11 +44,12 @@
 		<li><a href="lab4/calculator.php">calculator.php (Онлайн-калькулятор)</a></li>
 	</ul>
 
-	<h1>Лабораторная работа №5</h1>
-	<ul>
-		<li><a href="lab5/file.php">file.php (Работа с файлами)</a></li>
-		<li><a href="lab5/upload.php">upload.php (Загрузка файла на сервер)</a></li>
-	</ul>
+<h2>Лабораторная работа №5</h2>
+<ul>
+  <li><a href="lab5/file.php">file.php (Работа с файлами)</a></li>
+  <li><a href="lab5/upload.php">upload.php (Загрузка файла на сервер)</a></li>
+  <li><a href="lab5/gallery.php">gallery.php (Галерея изображений)</a></li>
+</ul>
 
 	<h1>Лабораторная работа №6</h1>
 	<ul>
@@ -66,12 +67,7 @@
 		<li><a href="lab8/gbook.php">gbook.php (Гостевая книга на MySQL)</a></li>
 	</ul>
 
-	<h2>Лабораторная работа №5</h2>
-<ul>
-  <li><a href="lab5/file.php">file.php (Работа с файлами)</a></li>
-  <li><a href="lab5/upload.php">upload.php (Загрузка файла на сервер)</a></li>
-  <li><a href="lab5/gallery.php">gallery.php (Галерея изображений)</a></li>
-</ul>
+
 	
 </body>
 </html>
