@@ -1,6 +1,8 @@
 <?php
 declare(strict_types=1);
 
+const UPLOAD_DIR = __DIR__ . '/../../upload';
+
 $uploadInfo = '';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_FILES['fupload'])) {
@@ -21,13 +23,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_FILES['fupload'])) {
 	$uploadInfo .= 'Код ошибки: ' . $error . '</p>';
 
 	if ($error === UPLOAD_ERR_OK && $mimeType === 'image/jpeg' && is_file($tmpName)) {
-		$uploadDir = __DIR__ . '/upload';
-		if (!is_dir($uploadDir)) {
-			mkdir($uploadDir, 0755, true);
+		if (!is_dir(UPLOAD_DIR)) {
+			mkdir(UPLOAD_DIR, 0755, true);
 		}
 
 		$hash = hash_file('sha256', $tmpName);
-		$targetPath = $uploadDir . '/' . $hash . '.jpg';
+		$targetPath = UPLOAD_DIR . '/' . $hash . '.jpg';
 
 		if (move_uploaded_file($tmpName, $targetPath)) {
 			$uploadInfo .= '<p>Файл сохранён как: <code>' . htmlspecialchars($hash . '.jpg', ENT_QUOTES, 'UTF-8') . '</code></p>';
@@ -47,16 +48,18 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_FILES['fupload'])) {
 	<title>Загрузка файла на сервер</title>
 </head>
 <body>
-  <div>
-   <?= $uploadInfo ?>
-  </div>
-  <form enctype="multipart/form-data"
-        action="<?= htmlspecialchars($_SERVER['PHP_SELF'], ENT_QUOTES, 'UTF-8') ?>" method="post">
-    <p>
-      <input type="hidden" name="MAX_FILE_SIZE" value="10485760">
-      <input type="file" name="fupload"><br>
-      <button type="submit">Загрузить</button>
-    </p>
-   </form>
+	<h1>Загрузка изображения</h1>
+	<div>
+		<?= $uploadInfo ?>
+	</div>
+	<form enctype="multipart/form-data"
+		  action="<?= htmlspecialchars($_SERVER['PHP_SELF'], ENT_QUOTES, 'UTF-8') ?>" method="post">
+		<p>
+			<input type="hidden" name="MAX_FILE_SIZE" value="10485760">
+			<input type="file" name="fupload" accept="image/jpeg"><br><br>
+			<button type="submit">Загрузить</button>
+		</p>
+	</form>
+	<p><a href="gallery.php">Перейти в галерею →</a></p>
 </body>
 </html>
