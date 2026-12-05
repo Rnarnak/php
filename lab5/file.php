@@ -1,11 +1,11 @@
 <?php
 declare(strict_types=1);
 
-const USERS_FILE = __DIR__ . '/users.txt';
+const USERS_FILE = __DIR__ . '/../../users.txt';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-	$fname = htmlspecialchars(strip_tags(trim((string) ($_POST['fname'] ?? ''))), ENT_QUOTES, 'UTF-8');
-	$lname = htmlspecialchars(strip_tags(trim((string) ($_POST['lname'] ?? ''))), ENT_QUOTES, 'UTF-8');
+	$fname = strip_tags(trim((string) ($_POST['fname'] ?? '')));
+	$lname = strip_tags(trim((string) ($_POST['lname'] ?? '')));
 
 	if ($fname !== '' && $lname !== '') {
 		$line = "{$fname} {$lname}" . PHP_EOL;
@@ -32,14 +32,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <h1>Заполните форму</h1>
 
 <form method="post" action="<?= htmlspecialchars($_SERVER['PHP_SELF'], ENT_QUOTES, 'UTF-8') ?>">
-
-Имя: <input type="text" name="fname"><br>
-Фамилия: <input type="text" name="lname"><br>
-
-<br>
-
-<input type="submit" value="Отправить!">
-
+	Имя: <input type="text" name="fname"><br>
+	Фамилия: <input type="text" name="lname"><br>
+	<br>
+	<input type="submit" value="Отправить!">
 </form>
 
 <?php
