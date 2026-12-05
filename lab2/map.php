@@ -18,7 +18,7 @@ function map(array $array, callable $callback): array
 }
 
 $numbers = [1, 2, 3, 4, 5];
-$squared = map($numbers, fn(int|float $n): int|float => $n ** 2);
+$squared = map($numbers, fn(int|float $n): int|float => $n ** 2); #укороченная запись обычной анонимной функции, для одного выражения,как правило которое применится к каждому элементу
 ?>
 <!DOCTYPE html>
 <html lang="ru">
